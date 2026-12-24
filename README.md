@@ -1,10 +1,8 @@
-`[last edit to README on 07/22/2025 14:17 GMT]`
+`[last edit to README on 24/12/2026 14:17 GMT]`
 
-_Intrigued by explorations of the intersection between computer science and physics, mathematics, and culture._
+கற்றது கைமண் அளவு, கல்லாதது உலகளவு —Auvaiyār.
 
-Motto: கற்றது கைமண் அளவு, கல்லாதது உலகளவு / What is learned is but a handful of earth; what remains unknown is as vast as the cosmos. —Auvaiyār
-
-See https://akhilesh-balaji.github.io/ for a more colourful bio.
+See https://akhilesh-balaji.github.io/.
 
 <!---
 ***
